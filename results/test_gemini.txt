@@ -1,0 +1,12 @@
+test: 20 notes, gemini (gemini-3.5-flash-lite)
+  main_complaint   F1  86.8%   found 23, wrong 2, missed 5
+  symptoms         F1  94.3%   found 25, wrong 1, missed 2
+  medical_history  F1  97.9%   found 23, wrong 0, missed 1
+  medications      F1  98.4%   found 30, wrong 0, missed 1
+  allergies        F1 100.0%   found 13, wrong 0, missed 0
+  exams_ordered    F1 100.0%   found 30, wrong 0, missed 0
+  follow_up        F1  97.3%   found 18, wrong 0, missed 1
+  overall          F1  96.1%   found 162, wrong 3, missed 10
+  overall exact    F1  82.5%   found 139, wrong 26, missed 33
+  invented: 0/165 items (caught by the check and removed: 0)
+  time per note: average 6956 ms, slowest 15030 ms

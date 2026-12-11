@@ -1,0 +1,1518 @@
+{
+  "n001": {
+    "seconds": 2.29,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "cough",
+          "source": "45-year-old man seen today for a cough that started five days ago."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "sore throat",
+          "source": "He also reports a sore throat and a mild fever since yesterday."
+        },
+        {
+          "value": "mild fever",
+          "source": "He also reports a sore throat and a mild fever since yesterday."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "hypertension",
+          "source": "History of hypertension, well controlled."
+        }
+      ],
+      "medications": [
+        {
+          "value": "amlodipine 5 mg once daily",
+          "source": "He takes amlodipine 5 mg once daily."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "penicillin",
+          "source": "Allergic to penicillin, which gave him a rash."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Chest X-ray",
+          "source": "Chest X-ray requested."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Review in one week if symptoms persist",
+          "source": "Review in one week if symptoms persist."
+        }
+      ]
+    }
+  },
+  "n002": {
+    "seconds": 2.04,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "routine diabetes check-up",
+          "source": "Reason for visit: routine diabetes check-up."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "tingling in both feet",
+          "source": "Complaints: tingling in both feet and increased thirst for two months."
+        },
+        {
+          "value": "increased thirst",
+          "source": "Complaints: tingling in both feet and increased thirst for two months."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "T2DM",
+          "source": "History: T2DM for 8 years, HTN, appendectomy in 2015."
+        },
+        {
+          "value": "HTN",
+          "source": "History: T2DM for 8 years, HTN, appendectomy in 2015."
+        },
+        {
+          "value": "appendectomy",
+          "source": "History: T2DM for 8 years, HTN, appendectomy in 2015."
+        }
+      ],
+      "medications": [
+        {
+          "value": "metformin 1000 mg twice daily",
+          "source": "Current medications: metformin 1000 mg twice daily, ramipril 10 mg daily."
+        },
+        {
+          "value": "ramipril 10 mg daily",
+          "source": "Current medications: metformin 1000 mg twice daily, ramipril 10 mg daily."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "NKDA",
+          "source": "Allergies: NKDA."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "HbA1c",
+          "source": "Plan: HbA1c, fasting lipid panel and urine albumin ordered."
+        },
+        {
+          "value": "fasting lipid panel",
+          "source": "Plan: HbA1c, fasting lipid panel and urine albumin ordered."
+        },
+        {
+          "value": "urine albumin",
+          "source": "Plan: HbA1c, fasting lipid panel and urine albumin ordered."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Return in 3 months",
+          "source": "Return in 3 months with results."
+        }
+      ]
+    }
+  },
+  "n003": {
+    "seconds": 1.87,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "chest tightness on exertion",
+          "source": "58 y/o F c/o chest tightness on exertion x 2 weeks."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "SOB",
+          "source": "Assoc SOB, no sweating, no nausea."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "hyperlipidemia",
+          "source": "PMH: hyperlipidemia."
+        }
+      ],
+      "medications": [
+        {
+          "value": "atorvastatin 20 mg nocte",
+          "source": "Meds: atorvastatin 20 mg nocte."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "No allergies known",
+          "source": "No allergies known."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "ECG",
+          "source": "ECG and troponin today, stress test booked."
+        },
+        {
+          "value": "troponin",
+          "source": "ECG and troponin today, stress test booked."
+        },
+        {
+          "value": "stress test",
+          "source": "ECG and troponin today, stress test booked."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "cardiology clinic 2 weeks",
+          "source": "F/U cardiology clinic 2 weeks."
+        }
+      ]
+    }
+  },
+  "n004": {
+    "seconds": 1.51,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "right ear pain",
+          "source": "Mother brings her 6-year-old son because of right ear pain since last night."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "runny nose",
+          "source": "He had a runny nose last week."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "No medical problems",
+          "source": "No medical problems."
+        }
+      ],
+      "medications": [
+        {
+          "value": "amoxicillin syrup 250 mg three times a day for 7 days",
+          "source": "Start amoxicillin syrup 250 mg three times a day for 7 days and paracetamol syrup if needed."
+        },
+        {
+          "value": "paracetamol syrup if needed",
+          "source": "Start amoxicillin syrup 250 mg three times a day for 7 days and paracetamol syrup if needed."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [],
+      "follow_up": []
+    }
+  },
+  "n005": {
+    "seconds": 1.68,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "recurrent headaches",
+          "source": "Chief complaint: recurrent headaches."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "throbbing left-sided headaches",
+          "source": "HPI: 29-year-old woman with throbbing left-sided headaches, twice a month for the past year."
+        },
+        {
+          "value": "nausea",
+          "source": "Attacks come with nausea and sensitivity to light."
+        },
+        {
+          "value": "sensitivity to light",
+          "source": "Attacks come with nausea and sensitivity to light."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "none of note",
+          "source": "Past history: none of note."
+        }
+      ],
+      "medications": [
+        {
+          "value": "none regular",
+          "source": "Medications: none regular, takes ibuprofen 400 mg during attacks."
+        },
+        {
+          "value": "ibuprofen 400 mg",
+          "source": "Medications: none regular, takes ibuprofen 400 mg during attacks."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [
+        {
+          "value": "headache diary",
+          "source": "Plan: headache diary for 6 weeks."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "in 6 weeks with the diary",
+          "source": "Follow up in 6 weeks with the diary."
+        }
+      ]
+    }
+  },
+  "n006": {
+    "seconds": 1.63,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "burning on urination for 3 days",
+          "source": "34-year-old woman, 20 weeks pregnant, presents with burning on urination for 3 days."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "increased frequency",
+          "source": "She also has increased frequency."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "20 weeks pregnant",
+          "source": "34-year-old woman, 20 weeks pregnant, presents with burning on urination for 3 days."
+        },
+        {
+          "value": "Previous kidney stone in 2021",
+          "source": "Previous kidney stone in 2021."
+        }
+      ],
+      "medications": [
+        {
+          "value": "folic acid 5 mg daily",
+          "source": "She takes folic acid 5 mg daily and iron tablets."
+        },
+        {
+          "value": "iron tablets",
+          "source": "She takes folic acid 5 mg daily and iron tablets."
+        },
+        {
+          "value": "Cefalexin 500 mg four times a day for 7 days",
+          "source": "Cefalexin 500 mg four times a day for 7 days prescribed."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "sulfa drugs",
+          "source": "Severe reaction to sulfa drugs in the past."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Urine culture",
+          "source": "Urine culture sent."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Recheck urine after treatment",
+          "source": "Recheck urine after treatment."
+        }
+      ]
+    }
+  },
+  "n007": {
+    "seconds": 1.32,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "lower back pain after lifting a heavy box on Monday",
+          "source": "Complaint: lower back pain after lifting a heavy box on Monday."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "The pain goes down the left leg",
+          "source": "The pain goes down the left leg."
+        }
+      ],
+      "medical_history": [],
+      "medications": [
+        {
+          "value": "naproxen 500 mg twice daily with food for 5 days",
+          "source": "Treatment: naproxen 500 mg twice daily with food for 5 days."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [],
+      "follow_up": [
+        {
+          "value": "Come back if the leg pain worsens or numbness appears",
+          "source": "Come back if the leg pain worsens or numbness appears."
+        }
+      ]
+    }
+  },
+  "n008": {
+    "seconds": 1.97,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "worsening wheeze over three days",
+          "source": "Teenage girl, 16, known asthmatic, seen for worsening wheeze over three days."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Night-time cough",
+          "source": "Night-time cough and needs her inhaler more often."
+        },
+        {
+          "value": "needs her inhaler more often",
+          "source": "Night-time cough and needs her inhaler more often."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "asthmatic",
+          "source": "Teenage girl, 16, known asthmatic, seen for worsening wheeze over three days."
+        }
+      ],
+      "medications": [
+        {
+          "value": "salbutamol inhaler as needed",
+          "source": "Uses salbutamol inhaler as needed and beclometasone inhaler twice daily."
+        },
+        {
+          "value": "beclometasone inhaler twice daily",
+          "source": "Uses salbutamol inhaler as needed and beclometasone inhaler twice daily."
+        },
+        {
+          "value": "Prednisolone 30 mg daily for 5 days",
+          "source": "Prednisolone 30 mg daily for 5 days."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "dust mites",
+          "source": "Allergic to dust mites and cats."
+        },
+        {
+          "value": "cats",
+          "source": "Allergic to dust mites and cats."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Spirometry",
+          "source": "Spirometry to be repeated in 4 weeks."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "4 weeks",
+          "source": "Spirometry to be repeated in 4 weeks."
+        },
+        {
+          "value": "48 hours",
+          "source": "See again in 48 hours."
+        }
+      ]
+    }
+  },
+  "n009": {
+    "seconds": 1.71,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "Burning pain in the upper stomach for 3 weeks, worse after meals",
+          "source": "Burning pain in the upper stomach for 3 weeks, worse after meals."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Bloating",
+          "source": "Bloating and occasional heartburn."
+        },
+        {
+          "value": "occasional heartburn",
+          "source": "Bloating and occasional heartburn."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "knee arthritis",
+          "source": "Patient has knee arthritis."
+        }
+      ],
+      "medications": [
+        {
+          "value": "paracetamol 1 g when needed",
+          "source": "Now on paracetamol 1 g when needed."
+        },
+        {
+          "value": "Omeprazole 20 mg daily",
+          "source": "Omeprazole 20 mg daily started today."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "None known",
+          "source": "None known."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Helicobacter stool test",
+          "source": "Helicobacter stool test requested."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Phone call with the result in 10 days",
+          "source": "Phone call with the result in 10 days."
+        }
+      ]
+    }
+  },
+  "n010": {
+    "seconds": 1.87,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "repeat prescription",
+          "source": "Patient came in for a repeat prescription."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [],
+      "medications": [
+        {
+          "value": "lisinopril 10 mg daily",
+          "source": "Repeat lisinopril 10 mg daily."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [],
+      "follow_up": []
+    }
+  },
+  "n011": {
+    "seconds": 2.15,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "tiredness for the past two months",
+          "source": "Woman aged 42 came in because of tiredness for the past two months."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "gained 4 kg",
+          "source": "She has also gained 4 kg and feels cold all the time."
+        },
+        {
+          "value": "feels cold all the time",
+          "source": "She has also gained 4 kg and feels cold all the time."
+        }
+      ],
+      "medical_history": [],
+      "medications": [
+        {
+          "value": "Takes no regular medication",
+          "source": "Takes no regular medication."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "No known allergies",
+          "source": "No known allergies."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "TSH",
+          "source": "TSH and free T4 requested."
+        },
+        {
+          "value": "free T4",
+          "source": "TSH and free T4 requested."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Come back in two weeks to discuss the results",
+          "source": "Come back in two weeks to discuss the results."
+        }
+      ]
+    }
+  },
+  "n012": {
+    "seconds": 2.49,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "painful swollen right big toe since yesterday morning",
+          "source": "Complaint: painful swollen right big toe since yesterday morning."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "redness",
+          "source": "Other symptoms: redness and warmth over the joint."
+        },
+        {
+          "value": "warmth over the joint",
+          "source": "Other symptoms: redness and warmth over the joint."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "gout in 2023",
+          "source": "PMH: gout in 2023, high blood pressure, CKD stage 3."
+        },
+        {
+          "value": "high blood pressure",
+          "source": "PMH: gout in 2023, high blood pressure, CKD stage 3."
+        },
+        {
+          "value": "CKD stage 3",
+          "source": "PMH: gout in 2023, high blood pressure, CKD stage 3."
+        }
+      ],
+      "medications": [
+        {
+          "value": "hydrochlorothiazide 25 mg daily",
+          "source": "Drugs: hydrochlorothiazide 25 mg daily, allopurinol 100 mg daily."
+        },
+        {
+          "value": "allopurinol 100 mg daily",
+          "source": "Drugs: hydrochlorothiazide 25 mg daily, allopurinol 100 mg daily."
+        },
+        {
+          "value": "colchicine 0.5 mg twice daily for 3 days",
+          "source": "Treatment: colchicine 0.5 mg twice daily for 3 days."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "none",
+          "source": "Allergies: none."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "serum uric acid",
+          "source": "Orders: serum uric acid and creatinine."
+        },
+        {
+          "value": "creatinine",
+          "source": "Orders: serum uric acid and creatinine."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "1 week",
+          "source": "Follow-up: 1 week."
+        }
+      ]
+    }
+  },
+  "n013": {
+    "seconds": 1.54,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "low mood x 3 months",
+          "source": "37 y/o M, low mood x 3 months."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Poor sleep",
+          "source": "Poor sleep, loss of appetite, poor concentration."
+        },
+        {
+          "value": "loss of appetite",
+          "source": "Poor sleep, loss of appetite, poor concentration."
+        },
+        {
+          "value": "poor concentration",
+          "source": "Poor sleep, loss of appetite, poor concentration."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "No prior psych hx",
+          "source": "No prior psych hx."
+        }
+      ],
+      "medications": [
+        {
+          "value": "sertraline 50 mg OD",
+          "source": "Start sertraline 50 mg OD."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "No allergies",
+          "source": "No allergies."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "TFTs",
+          "source": "TFTs, FBC."
+        },
+        {
+          "value": "FBC",
+          "source": "TFTs, FBC."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "R/V 2/52",
+          "source": "R/V 2/52."
+        }
+      ]
+    }
+  },
+  "n014": {
+    "seconds": 1.59,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "Itchy rash on both elbows for one month",
+          "source": "Itchy rash on both elbows for one month."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [
+        {
+          "value": "Asthma as a child",
+          "source": "Asthma as a child."
+        },
+        {
+          "value": "Hay fever",
+          "source": "Hay fever."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Emollient cream twice a day",
+          "source": "Emollient cream twice a day."
+        },
+        {
+          "value": "Hydrocortisone 1% cream once daily for 7 days",
+          "source": "Hydrocortisone 1% cream once daily for 7 days."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [],
+      "follow_up": [
+        {
+          "value": "Return if no improvement after two weeks",
+          "source": "Return if no improvement after two weeks."
+        }
+      ]
+    }
+  },
+  "n015": {
+    "seconds": 1.35,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "red and sticky left eye",
+          "source": "Young man, 24, with red and sticky left eye since this morning."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [],
+      "medications": [
+        {
+          "value": "Chloramphenicol eye drops four times a day for 5 days",
+          "source": "Chloramphenicol eye drops four times a day for 5 days were prescribed."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [],
+      "follow_up": [
+        {
+          "value": "If no better in 3 days, come back",
+          "source": "If no better in 3 days, come back."
+        }
+      ]
+    }
+  },
+  "n016": {
+    "seconds": 2.84,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "feeling dizzy and short of breath on stairs",
+          "source": "Reason for visit: feeling dizzy and short of breath on stairs."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Heavy periods over the last year",
+          "source": "History of present illness: Symptoms for 6 weeks. Heavy periods over the last year. Palpitations at times."
+        },
+        {
+          "value": "Palpitations at times",
+          "source": "History of present illness: Symptoms for 6 weeks. Heavy periods over the last year. Palpitations at times."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "fibroids diagnosed in 2022",
+          "source": "Past history: fibroids diagnosed in 2022."
+        }
+      ],
+      "medications": [
+        {
+          "value": "oral contraceptive pill",
+          "source": "Medications: oral contraceptive pill."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "latex",
+          "source": "Allergies: latex."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "full blood count",
+          "source": "Orders: full blood count, ferritin, pelvic ultrasound."
+        },
+        {
+          "value": "ferritin",
+          "source": "Orders: full blood count, ferritin, pelvic ultrasound."
+        },
+        {
+          "value": "pelvic ultrasound",
+          "source": "Orders: full blood count, ferritin, pelvic ultrasound."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "see in 10 days with results",
+          "source": "Follow-up: see in 10 days with results."
+        }
+      ]
+    }
+  },
+  "n017": {
+    "seconds": 3.35,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "twisted his right knee",
+          "source": "A 19-year-old football player twisted his right knee during a match on Saturday."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "pain",
+          "source": "He now has pain and swelling on the inside of the knee, and it sometimes gives way."
+        },
+        {
+          "value": "swelling on the inside of the knee",
+          "source": "He now has pain and swelling on the inside of the knee, and it sometimes gives way."
+        },
+        {
+          "value": "it sometimes gives way",
+          "source": "He now has pain and swelling on the inside of the knee, and it sometimes gives way."
+        }
+      ],
+      "medical_history": [],
+      "medications": [
+        {
+          "value": "ibuprofen 400 mg",
+          "source": "He takes ibuprofen 400 mg when the pain is bad."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [
+        {
+          "value": "MRI of the right knee",
+          "source": "MRI of the right knee ordered."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Physiotherapy referral given",
+          "source": "Physiotherapy referral given."
+        },
+        {
+          "value": "Clinic visit after the MRI",
+          "source": "Clinic visit after the MRI."
+        }
+      ]
+    }
+  },
+  "n018": {
+    "seconds": 2.12,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "room-spinning dizziness on turning head x 4 days",
+          "source": "67F room-spinning dizziness on turning head x 4 days."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Nausea +",
+          "source": "Nausea +."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "HTN",
+          "source": "HTN, OA."
+        },
+        {
+          "value": "OA",
+          "source": "HTN, OA."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Perindopril 4 mg mane",
+          "source": "Perindopril 4 mg mane, paracetamol PRN."
+        },
+        {
+          "value": "paracetamol PRN",
+          "source": "Perindopril 4 mg mane, paracetamol PRN."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "NKA",
+          "source": "NKA."
+        }
+      ],
+      "exams_ordered": [],
+      "follow_up": [
+        {
+          "value": "1/52 if persists",
+          "source": "FU 1/52 if persists."
+        }
+      ]
+    }
+  },
+  "n019": {
+    "seconds": 2.47,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "not passed a normal stool for a week",
+          "source": "Father brings his 4-year-old daughter, who has not passed a normal stool for a week."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Passing stools is painful",
+          "source": "Passing stools is painful and she has tummy aches."
+        },
+        {
+          "value": "tummy aches",
+          "source": "Passing stools is painful and she has tummy aches."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "no health problems",
+          "source": "She was born at term and has no health problems."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Macrogol sachets once daily for two weeks",
+          "source": "Macrogol sachets once daily for two weeks."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "Allergic to eggs",
+          "source": "Allergic to eggs."
+        }
+      ],
+      "exams_ordered": [],
+      "follow_up": [
+        {
+          "value": "See the GP again in two weeks",
+          "source": "See the GP again in two weeks."
+        }
+      ]
+    }
+  },
+  "n020": {
+    "seconds": 1.36,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "post-operative check",
+          "source": "Visit type: post-operative check, 10 days after laparoscopic cholecystectomy."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Mild pain at the wound site",
+          "source": "Patient feels well. Mild pain at the wound site."
+        }
+      ],
+      "medical_history": [],
+      "medications": [
+        {
+          "value": "paracetamol 1 g up to four times a day as needed",
+          "source": "Medications: paracetamol 1 g up to four times a day as needed."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "codeine causes vomiting",
+          "source": "Allergies: codeine causes vomiting."
+        }
+      ],
+      "exams_ordered": [],
+      "follow_up": [
+        {
+          "value": "none planned unless problems arise",
+          "source": "Next visit: none planned unless problems arise."
+        }
+      ]
+    }
+  },
+  "n021": {
+    "seconds": 8.84,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "palpitations + fatigue x 3d",
+          "source": "72M palpitations + fatigue x 3d."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [
+        {
+          "value": "AF",
+          "source": "Known AF on apixaban 5 mg BD, bisoprolol 2.5 mg OD."
+        },
+        {
+          "value": "T2DM",
+          "source": "T2DM."
+        }
+      ],
+      "medications": [
+        {
+          "value": "apixaban 5 mg BD",
+          "source": "Known AF on apixaban 5 mg BD, bisoprolol 2.5 mg OD."
+        },
+        {
+          "value": "bisoprolol 2.5 mg OD",
+          "source": "Known AF on apixaban 5 mg BD, bisoprolol 2.5 mg OD."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "nil",
+          "source": "Allergies: nil."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "TFTs",
+          "source": "TFTs and U&E sent."
+        },
+        {
+          "value": "U&E",
+          "source": "TFTs and U&E sent."
+        },
+        {
+          "value": "Echo",
+          "source": "Echo requested."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Cardiology OPD 4/52",
+          "source": "Cardiology OPD 4/52."
+        }
+      ]
+    }
+  },
+  "n022": {
+    "seconds": 2.6,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "breathlessness has been worse for five days",
+          "source": "This 66-year-old former miner has COPD and came because his breathlessness has been worse for five days."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "coughing up more green sputum",
+          "source": "He is coughing up more green sputum."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "COPD",
+          "source": "This 66-year-old former miner has COPD and came because his breathlessness has been worse for five days."
+        }
+      ],
+      "medications": [
+        {
+          "value": "tiotropium inhaler once daily",
+          "source": "He uses a tiotropium inhaler once daily and salbutamol as needed."
+        },
+        {
+          "value": "salbutamol as needed",
+          "source": "He uses a tiotropium inhaler once daily and salbutamol as needed."
+        },
+        {
+          "value": "Doxycycline 100 mg daily for 5 days",
+          "source": "Doxycycline 100 mg daily for 5 days and prednisolone 30 mg daily for 5 days prescribed."
+        },
+        {
+          "value": "prednisolone 30 mg daily for 5 days",
+          "source": "Doxycycline 100 mg daily for 5 days and prednisolone 30 mg daily for 5 days prescribed."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "No allergies are known",
+          "source": "No allergies are known."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Sputum culture",
+          "source": "Sputum culture and chest X-ray arranged."
+        },
+        {
+          "value": "chest X-ray",
+          "source": "Sputum culture and chest X-ray arranged."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Telephone review on Friday",
+          "source": "Telephone review on Friday."
+        }
+      ]
+    }
+  },
+  "n023": {
+    "seconds": 1.77,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "facial pain",
+          "source": "CC: facial pain and blocked nose for 10 days."
+        },
+        {
+          "value": "blocked nose",
+          "source": "CC: facial pain and blocked nose for 10 days."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "thick yellow discharge",
+          "source": "ROS: thick yellow discharge, reduced smell. No fever."
+        },
+        {
+          "value": "reduced smell",
+          "source": "ROS: thick yellow discharge, reduced smell. No fever."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "nil",
+          "source": "PMH: nil."
+        }
+      ],
+      "medications": [
+        {
+          "value": "xylometazoline nasal spray",
+          "source": "P: xylometazoline nasal spray for 3 days. No antibiotics for now. No tests."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "pollen",
+          "source": "Allergies: pollen."
+        }
+      ],
+      "exams_ordered": [],
+      "follow_up": [
+        {
+          "value": "Reassess if worse after 1 week",
+          "source": "Reassess if worse after 1 week."
+        }
+      ]
+    }
+  },
+  "n024": {
+    "seconds": 2.3,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "trouble sleeping",
+          "source": "Retired teacher, 70, complains of trouble sleeping for three months."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "wakes at 4 am",
+          "source": "She wakes at 4 am and cannot fall back asleep."
+        },
+        {
+          "value": "cannot fall back asleep",
+          "source": "She wakes at 4 am and cannot fall back asleep."
+        },
+        {
+          "value": "tired during the day",
+          "source": "She feels tired during the day."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "underactive thyroid",
+          "source": "She takes levothyroxine 75 mcg each morning for an underactive thyroid."
+        }
+      ],
+      "medications": [
+        {
+          "value": "levothyroxine 75 mcg each morning",
+          "source": "She takes levothyroxine 75 mcg each morning for an underactive thyroid."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [],
+      "follow_up": []
+    }
+  },
+  "n025": {
+    "seconds": 2.17,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "new confusion since yesterday",
+          "source": "Reason for visit: new confusion since yesterday, reported by her daughter."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "poor appetite",
+          "source": "Symptoms: poor appetite, smelly urine."
+        },
+        {
+          "value": "smelly urine",
+          "source": "Symptoms: poor appetite, smelly urine."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "dementia",
+          "source": "Known conditions: dementia, heart failure, osteoporosis."
+        },
+        {
+          "value": "heart failure",
+          "source": "Known conditions: dementia, heart failure, osteoporosis."
+        },
+        {
+          "value": "osteoporosis",
+          "source": "Known conditions: dementia, heart failure, osteoporosis."
+        }
+      ],
+      "medications": [
+        {
+          "value": "furosemide 40 mg daily",
+          "source": "Treatment at home: furosemide 40 mg daily, alendronate 70 mg weekly, donepezil 10 mg at night."
+        },
+        {
+          "value": "alendronate 70 mg weekly",
+          "source": "Treatment at home: furosemide 40 mg daily, alendronate 70 mg weekly, donepezil 10 mg at night."
+        },
+        {
+          "value": "donepezil 10 mg at night",
+          "source": "Treatment at home: furosemide 40 mg daily, alendronate 70 mg weekly, donepezil 10 mg at night."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "amoxicillin",
+          "source": "Allergies: amoxicillin (rash)."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "urine dipstick",
+          "source": "Tests: urine dipstick and culture, blood tests."
+        },
+        {
+          "value": "culture",
+          "source": "Tests: urine dipstick and culture, blood tests."
+        },
+        {
+          "value": "blood tests",
+          "source": "Tests: urine dipstick and culture, blood tests."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Home visit by the nurse tomorrow",
+          "source": "Home visit by the nurse tomorrow."
+        }
+      ]
+    }
+  },
+  "n026": {
+    "seconds": 2.28,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "Pre-operative assessment before a right hip replacement planned for next month.",
+          "source": "Pre-operative assessment before a right hip replacement planned for next month."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "hip pain when walking",
+          "source": "No complaints at present apart from hip pain when walking."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "type 2 diabetes",
+          "source": "Medical history includes type 2 diabetes and a heart attack in 2019."
+        },
+        {
+          "value": "heart attack in 2019",
+          "source": "Medical history includes type 2 diabetes and a heart attack in 2019."
+        }
+      ],
+      "medications": [
+        {
+          "value": "metformin 850 mg twice daily",
+          "source": "Regular tablets are metformin 850 mg twice daily, aspirin 75 mg daily and simvastatin 40 mg at night."
+        },
+        {
+          "value": "aspirin 75 mg daily",
+          "source": "Regular tablets are metformin 850 mg twice daily, aspirin 75 mg daily and simvastatin 40 mg at night."
+        },
+        {
+          "value": "simvastatin 40 mg at night",
+          "source": "Regular tablets are metformin 850 mg twice daily, aspirin 75 mg daily and simvastatin 40 mg at night."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "No known drug allergies",
+          "source": "No known drug allergies."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Blood tests",
+          "source": "Blood tests, ECG and chest X-ray requested."
+        },
+        {
+          "value": "ECG",
+          "source": "Blood tests, ECG and chest X-ray requested."
+        },
+        {
+          "value": "chest X-ray",
+          "source": "Blood tests, ECG and chest X-ray requested."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Anaesthetist review next week",
+          "source": "Anaesthetist review next week."
+        }
+      ]
+    }
+  },
+  "n027": {
+    "seconds": 1.38,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "Lump in the front of the neck",
+          "source": "Lump in the front of the neck, noticed two weeks ago."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [],
+      "medications": [],
+      "allergies": [],
+      "exams_ordered": [
+        {
+          "value": "Neck ultrasound",
+          "source": "Neck ultrasound and TSH."
+        },
+        {
+          "value": "TSH",
+          "source": "Neck ultrasound and TSH."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "3 weeks",
+          "source": "Results clinic in 3 weeks."
+        }
+      ]
+    }
+  },
+  "n028": {
+    "seconds": 1.63,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "sore throat",
+          "source": "17M sore throat, fever x 2d."
+        },
+        {
+          "value": "fever x 2d",
+          "source": "17M sore throat, fever x 2d."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Odynophagia",
+          "source": "Odynophagia."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "No PMH",
+          "source": "No PMH."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Clarithromycin 500 mg BD 5/7",
+          "source": "Clarithromycin 500 mg BD 5/7."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "Penicillin allergy - anaphylaxis",
+          "source": "Penicillin allergy - anaphylaxis."
+        }
+      ],
+      "exams_ordered": [],
+      "follow_up": [
+        {
+          "value": "Return PRN",
+          "source": "Return PRN."
+        }
+      ]
+    }
+  },
+  "n029": {
+    "seconds": 1.48,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "hurt her left ankle",
+          "source": "She slipped on wet stairs this morning and hurt her left ankle."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "swollen",
+          "source": "The ankle is swollen and she can bear weight only with difficulty."
+        },
+        {
+          "value": "bear weight only with difficulty",
+          "source": "The ankle is swollen and she can bear weight only with difficulty."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "otherwise healthy",
+          "source": "She is otherwise healthy and takes no medicines."
+        }
+      ],
+      "medications": [
+        {
+          "value": "takes no medicines",
+          "source": "She is otherwise healthy and takes no medicines."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [
+        {
+          "value": "X-ray of the left ankle",
+          "source": "X-ray of the left ankle ordered."
+        }
+      ],
+      "follow_up": []
+    }
+  },
+  "n030": {
+    "seconds": 2.31,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "racing heart at night for one week",
+          "source": "Main reason for consultation: racing heart at night for one week."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "shaking hands",
+          "source": "Associated: shaking hands, weight loss of 3 kg."
+        },
+        {
+          "value": "weight loss of 3 kg",
+          "source": "Associated: shaking hands, weight loss of 3 kg."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "no significant illness",
+          "source": "Background: no significant illness."
+        }
+      ],
+      "medications": [
+        {
+          "value": "cetirizine 10 mg daily",
+          "source": "Current drugs: cetirizine 10 mg daily."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "shellfish",
+          "source": "Allergies: shellfish."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "TSH",
+          "source": "Investigations: TSH and full blood count today."
+        },
+        {
+          "value": "full blood count",
+          "source": "Investigations: TSH and full blood count today."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "next Tuesday with the results",
+          "source": "Follow-up: next Tuesday with the results."
+        }
+      ]
+    }
+  }
+}

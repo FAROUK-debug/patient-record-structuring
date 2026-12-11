@@ -1,0 +1,12 @@
+test: 20 notes, rules
+  main_complaint   F1  75.0%   found 18, wrong 2, missed 10
+  symptoms         F1  36.4%   found 6, wrong 0, missed 21
+  medical_history  F1  40.0%   found 7, wrong 4, missed 17
+  medications      F1  83.0%   found 22, wrong 0, missed 9
+  allergies        F1  87.0%   found 10, wrong 0, missed 3
+  exams_ordered    F1  57.1%   found 12, wrong 0, missed 18
+  follow_up        F1  76.5%   found 13, wrong 2, missed 6
+  overall          F1  65.7%   found 88, wrong 8, missed 84
+  overall exact    F1  59.0%   found 79, wrong 17, missed 93
+  invented: 0/96 items
+  time per note: average 0 ms, slowest 1 ms

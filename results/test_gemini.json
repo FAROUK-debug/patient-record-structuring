@@ -1,0 +1,1019 @@
+{
+  "t001": {
+    "seconds": 15.03,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "sudden severe pain in the right flank",
+          "source": "35-year-old man arrived with sudden severe pain in the right flank since this morning."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "pain spreads to the groin",
+          "source": "The pain spreads to the groin and he has vomited twice."
+        },
+        {
+          "value": "vomited twice",
+          "source": "The pain spreads to the groin and he has vomited twice."
+        },
+        {
+          "value": "blood in his urine",
+          "source": "He noticed blood in his urine."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "kidney stone five years ago",
+          "source": "He had a kidney stone five years ago."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Diclofenac 75 mg injection",
+          "source": "Diclofenac 75 mg injection given."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "No known allergies",
+          "source": "No known allergies."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "CT scan of the abdomen",
+          "source": "CT scan of the abdomen and urine test ordered."
+        },
+        {
+          "value": "urine test",
+          "source": "CT scan of the abdomen and urine test ordered."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Urology appointment within one week",
+          "source": "Urology appointment within one week."
+        }
+      ]
+    }
+  },
+  "t002": {
+    "seconds": 3.88,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "blood pressure review",
+          "source": "Visit: blood pressure review."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [
+        {
+          "value": "hypertension",
+          "source": "Past medical history: hypertension since 2017, gout."
+        },
+        {
+          "value": "gout",
+          "source": "Past medical history: hypertension since 2017, gout."
+        }
+      ],
+      "medications": [
+        {
+          "value": "losartan 50 mg daily",
+          "source": "Medications: losartan 50 mg daily, allopurinol 300 mg daily."
+        },
+        {
+          "value": "allopurinol 300 mg daily",
+          "source": "Medications: losartan 50 mg daily, allopurinol 300 mg daily."
+        },
+        {
+          "value": "losartan to 100 mg daily",
+          "source": "Plan: increase losartan to 100 mg daily. U&E in 2 weeks. Review in 4 weeks."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "none known",
+          "source": "Allergies: none known."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "U&E",
+          "source": "Plan: increase losartan to 100 mg daily. U&E in 2 weeks. Review in 4 weeks."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "in 4 weeks",
+          "source": "Plan: increase losartan to 100 mg daily. U&E in 2 weeks. Review in 4 weeks."
+        }
+      ]
+    }
+  },
+  "t003": {
+    "seconds": 4.92,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "bloating + crampy abdo pain",
+          "source": "28F bloating + crampy abdo pain x 6/12, worse with stress."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Alternating bowel habit",
+          "source": "Alternating bowel habit."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "nil",
+          "source": "PMH nil."
+        }
+      ],
+      "medications": [
+        {
+          "value": "nil",
+          "source": "Meds nil."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "NKDA",
+          "source": "NKDA."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "FBC",
+          "source": "FBC, CRP, coeliac screen."
+        },
+        {
+          "value": "CRP",
+          "source": "FBC, CRP, coeliac screen."
+        },
+        {
+          "value": "coeliac screen",
+          "source": "FBC, CRP, coeliac screen."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "R/V 6/52",
+          "source": "R/V 6/52."
+        }
+      ]
+    }
+  },
+  "t004": {
+    "seconds": 2.0,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "Cracked, sore skin on both hands for 3 weeks",
+          "source": "Cracked, sore skin on both hands for 3 weeks."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [
+        {
+          "value": "Psoriasis",
+          "source": "Psoriasis diagnosed in 2016."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Betamethasone cream once daily for 2 weeks",
+          "source": "Betamethasone cream once daily for 2 weeks started today."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "Nickel",
+          "source": "Nickel."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Patch testing",
+          "source": "Patch testing requested."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Dermatology referral",
+          "source": "Dermatology referral."
+        }
+      ]
+    }
+  },
+  "t005": {
+    "seconds": 9.72,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "pain in his left shoulder for two months",
+          "source": "A 55-year-old painter reports pain in his left shoulder for two months, especially when raising his arm."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "pain in his left shoulder for two months",
+          "source": "A 55-year-old painter reports pain in his left shoulder for two months, especially when raising his arm."
+        },
+        {
+          "value": "Sleeping on that side is difficult",
+          "source": "Sleeping on that side is difficult."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "fractured wrist in 2010",
+          "source": "He had a fractured wrist in 2010."
+        }
+      ],
+      "medications": [
+        {
+          "value": "paracetamol",
+          "source": "He occasionally takes paracetamol."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [
+        {
+          "value": "Ultrasound of the shoulder",
+          "source": "Ultrasound of the shoulder was requested."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Physiotherapy",
+          "source": "Physiotherapy was arranged."
+        }
+      ]
+    }
+  },
+  "t006": {
+    "seconds": 9.99,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "antenatal check",
+          "source": "Reason for visit: antenatal check."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "ankle swelling",
+          "source": "Complaints: ankle swelling, back ache."
+        },
+        {
+          "value": "back ache",
+          "source": "Complaints: ankle swelling, back ache."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "28 weeks pregnant",
+          "source": "Patient is 28 weeks pregnant."
+        },
+        {
+          "value": "one previous caesarean in 2023",
+          "source": "Obstetric history: one previous caesarean in 2023."
+        }
+      ],
+      "medications": [
+        {
+          "value": "iron 200 mg daily",
+          "source": "Medications: iron 200 mg daily, folic acid 400 mcg daily."
+        },
+        {
+          "value": "folic acid 400 mcg daily",
+          "source": "Medications: iron 200 mg daily, folic acid 400 mcg daily."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "no known allergies",
+          "source": "Allergies: no known allergies."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "glucose tolerance test",
+          "source": "Tests ordered: glucose tolerance test, full blood count."
+        },
+        {
+          "value": "full blood count",
+          "source": "Tests ordered: glucose tolerance test, full blood count."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Next appointment in 4 weeks",
+          "source": "Next appointment in 4 weeks."
+        }
+      ]
+    }
+  },
+  "t007": {
+    "seconds": 2.78,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "fever",
+          "source": "42M fever, myalgia, dry cough x 2d."
+        },
+        {
+          "value": "myalgia",
+          "source": "42M fever, myalgia, dry cough x 2d."
+        },
+        {
+          "value": "dry cough",
+          "source": "42M fever, myalgia, dry cough x 2d."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [
+        {
+          "value": "Asthma, mild",
+          "source": "Asthma, mild."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Salbutamol PRN",
+          "source": "Salbutamol PRN."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "aspirin",
+          "source": "Allergies: aspirin."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Flu swab",
+          "source": "Flu swab sent."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Return if SOB",
+          "source": "Return if SOB."
+        }
+      ]
+    }
+  },
+  "t008": {
+    "seconds": 10.6,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "redness and swelling of the left lower leg",
+          "source": "Seen for redness and swelling of the left lower leg that appeared three days ago."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "warm and painful",
+          "source": "The area is warm and painful, and she felt feverish last night."
+        },
+        {
+          "value": "feverish",
+          "source": "The area is warm and painful, and she felt feverish last night."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "type 2 diabetes",
+          "source": "She has type 2 diabetes and varicose veins."
+        },
+        {
+          "value": "varicose veins",
+          "source": "She has type 2 diabetes and varicose veins."
+        }
+      ],
+      "medications": [
+        {
+          "value": "gliclazide 80 mg daily",
+          "source": "Her medicines are gliclazide 80 mg daily and metformin 500 mg twice daily."
+        },
+        {
+          "value": "metformin 500 mg twice daily",
+          "source": "Her medicines are gliclazide 80 mg daily and metformin 500 mg twice daily."
+        },
+        {
+          "value": "Flucloxacillin 500 mg four times a day for 7 days",
+          "source": "Flucloxacillin 500 mg four times a day for 7 days started."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "erythromycin",
+          "source": "She reacted badly to erythromycin years ago."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Blood glucose",
+          "source": "Blood glucose and CRP requested."
+        },
+        {
+          "value": "CRP",
+          "source": "Blood glucose and CRP requested."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "The wound nurse will see her on Thursday",
+          "source": "The wound nurse will see her on Thursday."
+        }
+      ]
+    }
+  },
+  "t009": {
+    "seconds": 9.0,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "Hot flushes and night sweats for five months",
+          "source": "Hot flushes and night sweats for five months."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Irregular periods",
+          "source": "Irregular periods."
+        },
+        {
+          "value": "Mood swings",
+          "source": "Mood swings."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "Migraine with aura",
+          "source": "Migraine with aura."
+        }
+      ],
+      "medications": [
+        {
+          "value": "None",
+          "source": "None."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [
+        {
+          "value": "FSH blood test",
+          "source": "FSH blood test."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Return in one month",
+          "source": "Return in one month."
+        }
+      ]
+    }
+  },
+  "t010": {
+    "seconds": 8.89,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "weak urinary stream x 1 yr",
+          "source": "68M weak urinary stream x 1 yr."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Nocturia x3",
+          "source": "Nocturia x3, hesitancy."
+        },
+        {
+          "value": "hesitancy",
+          "source": "Nocturia x3, hesitancy."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "CABG 2020",
+          "source": "PMH: CABG 2020, hyperlipidaemia."
+        },
+        {
+          "value": "hyperlipidaemia",
+          "source": "PMH: CABG 2020, hyperlipidaemia."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Aspirin 75 OD",
+          "source": "Aspirin 75 OD, rosuvastatin 10 nocte."
+        },
+        {
+          "value": "rosuvastatin 10 nocte",
+          "source": "Aspirin 75 OD, rosuvastatin 10 nocte."
+        },
+        {
+          "value": "Tamsulosin 400 mcg OD",
+          "source": "Tamsulosin 400 mcg OD started."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "NKDA",
+          "source": "NKDA."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "PSA",
+          "source": "PSA + U&E."
+        },
+        {
+          "value": "U&E",
+          "source": "PSA + U&E."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Urology if PSA raised",
+          "source": "Urology if PSA raised."
+        },
+        {
+          "value": "R/V 6/52",
+          "source": "R/V 6/52."
+        }
+      ]
+    }
+  },
+  "t011": {
+    "seconds": 2.54,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "diarrhoea and vomiting",
+          "source": "A 31-year-old woman has had diarrhoea and vomiting since last night after eating at a restaurant."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "stomach cramps",
+          "source": "She also has stomach cramps."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "no other illness",
+          "source": "She has no other illness and takes the contraceptive pill."
+        }
+      ],
+      "medications": [
+        {
+          "value": "contraceptive pill",
+          "source": "She has no other illness and takes the contraceptive pill."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [],
+      "follow_up": []
+    }
+  },
+  "t012": {
+    "seconds": 1.56,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "numbness in the right thumb and index finger at night",
+          "source": "Main problem: numbness in the right thumb and index finger at night."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "weak grip",
+          "source": "Other: weak grip, dropping things."
+        },
+        {
+          "value": "dropping things",
+          "source": "Other: weak grip, dropping things."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "hypothyroidism",
+          "source": "Medical background: hypothyroidism."
+        }
+      ],
+      "medications": [
+        {
+          "value": "levothyroxine 100 mcg daily",
+          "source": "Treatment: levothyroxine 100 mcg daily."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [
+        {
+          "value": "nerve conduction study",
+          "source": "Requested: nerve conduction study."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "orthopaedic clinic after the study",
+          "source": "Follow-up: orthopaedic clinic after the study."
+        }
+      ]
+    }
+  },
+  "t013": {
+    "seconds": 6.96,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "sneezing and an itchy nose every spring for three years",
+          "source": "Her mother says the 9-year-old has had sneezing and an itchy nose every spring for three years."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "eyes water",
+          "source": "Her eyes water too."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "eczema as a baby",
+          "source": "She had eczema as a baby."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Cetirizine syrup 5 mg daily",
+          "source": "Cetirizine syrup 5 mg daily and a steroid nasal spray once daily were prescribed."
+        },
+        {
+          "value": "steroid nasal spray once daily",
+          "source": "Cetirizine syrup 5 mg daily and a steroid nasal spray once daily were prescribed."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [
+        {
+          "value": "Allergy skin testing",
+          "source": "Allergy skin testing will be arranged."
+        }
+      ],
+      "follow_up": []
+    }
+  },
+  "t014": {
+    "seconds": 8.03,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "vomiting",
+          "source": "3 y/o M vomiting x 1 day, loose stools."
+        },
+        {
+          "value": "loose stools",
+          "source": "3 y/o M vomiting x 1 day, loose stools."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Drinking less",
+          "source": "Drinking less, wet nappies OK."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "No PMH",
+          "source": "No PMH."
+        }
+      ],
+      "medications": [
+        {
+          "value": "No regular meds",
+          "source": "No regular meds."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "none",
+          "source": "Allergy: none."
+        }
+      ],
+      "exams_ordered": [],
+      "follow_up": [
+        {
+          "value": "If no urine in 8h attend ED",
+          "source": "If no urine in 8h attend ED."
+        }
+      ]
+    }
+  },
+  "t015": {
+    "seconds": 2.86,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "yearly thyroid follow-up",
+          "source": "Consultation type: yearly thyroid follow-up."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [
+        {
+          "value": "Hashimoto thyroiditis since 2014",
+          "source": "Known: Hashimoto thyroiditis since 2014, vitamin D deficiency."
+        },
+        {
+          "value": "vitamin D deficiency",
+          "source": "Known: Hashimoto thyroiditis since 2014, vitamin D deficiency."
+        }
+      ],
+      "medications": [
+        {
+          "value": "levothyroxine 125 mcg daily",
+          "source": "Takes: levothyroxine 125 mcg daily and vitamin D 1000 units daily."
+        },
+        {
+          "value": "vitamin D 1000 units daily",
+          "source": "Takes: levothyroxine 125 mcg daily and vitamin D 1000 units daily."
+        }
+      ],
+      "allergies": [],
+      "exams_ordered": [
+        {
+          "value": "TSH",
+          "source": "Request: TSH and vitamin B12."
+        },
+        {
+          "value": "vitamin B12",
+          "source": "Request: TSH and vitamin B12."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Next check in 12 months",
+          "source": "Next check in 12 months."
+        }
+      ]
+    }
+  },
+  "t016": {
+    "seconds": 6.26,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "sick note",
+          "source": "Patient asks for a sick note after a cold."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [],
+      "medications": [],
+      "allergies": [],
+      "exams_ordered": [],
+      "follow_up": []
+    }
+  },
+  "t017": {
+    "seconds": 8.5,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "new, severe headache since two days",
+          "source": "Man of 62 with new, severe headache since two days and pain in the right temple."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "pain in the right temple",
+          "source": "Man of 62 with new, severe headache since two days and pain in the right temple."
+        },
+        {
+          "value": "Chewing makes his jaw ache",
+          "source": "Chewing makes his jaw ache and his vision was blurred briefly this morning."
+        },
+        {
+          "value": "vision was blurred briefly this morning",
+          "source": "Chewing makes his jaw ache and his vision was blurred briefly this morning."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "polymyalgia rheumatica",
+          "source": "He has polymyalgia rheumatica."
+        }
+      ],
+      "medications": [
+        {
+          "value": "prednisolone 5 mg daily",
+          "source": "He is on prednisolone 5 mg daily and alendronate 70 mg weekly."
+        },
+        {
+          "value": "alendronate 70 mg weekly",
+          "source": "He is on prednisolone 5 mg daily and alendronate 70 mg weekly."
+        },
+        {
+          "value": "Prednisolone increased to 60 mg daily",
+          "source": "Prednisolone increased to 60 mg daily."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "No allergies",
+          "source": "No allergies."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "ESR",
+          "source": "ESR and CRP urgently."
+        },
+        {
+          "value": "CRP",
+          "source": "ESR and CRP urgently."
+        },
+        {
+          "value": "Temporal artery biopsy",
+          "source": "Temporal artery biopsy requested."
+        }
+      ],
+      "follow_up": []
+    }
+  },
+  "t018": {
+    "seconds": 5.7,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "Fever and productive cough",
+          "source": "Fever and productive cough for 4 days."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "Right-sided chest pain on breathing in",
+          "source": "Right-sided chest pain on breathing in."
+        },
+        {
+          "value": "Loss of appetite",
+          "source": "Loss of appetite."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "Previous pneumonia in 2022",
+          "source": "Previous pneumonia in 2022."
+        }
+      ],
+      "medications": [
+        {
+          "value": "Amoxicillin 1 g three times a day for 5 days",
+          "source": "Amoxicillin 1 g three times a day for 5 days."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "No known allergy",
+          "source": "No known allergy."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "Chest X-ray",
+          "source": "Chest X-ray and CRP."
+        },
+        {
+          "value": "CRP",
+          "source": "Chest X-ray and CRP."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "48 hours",
+          "source": "48 hours."
+        }
+      ]
+    }
+  },
+  "t019": {
+    "seconds": 13.38,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "polyuria",
+          "source": "49M polyuria, polydipsia x 1/12, wt loss 5 kg."
+        },
+        {
+          "value": "polydipsia x 1/12",
+          "source": "49M polyuria, polydipsia x 1/12, wt loss 5 kg."
+        },
+        {
+          "value": "wt loss 5 kg",
+          "source": "49M polyuria, polydipsia x 1/12, wt loss 5 kg."
+        }
+      ],
+      "symptoms": [],
+      "medical_history": [],
+      "medications": [
+        {
+          "value": "No meds",
+          "source": "No meds."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "No allergies",
+          "source": "No allergies."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "HbA1c",
+          "source": "HbA1c, lipids, ACR."
+        },
+        {
+          "value": "lipids",
+          "source": "HbA1c, lipids, ACR."
+        },
+        {
+          "value": "ACR",
+          "source": "HbA1c, lipids, ACR."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "Dietitian referral",
+          "source": "Dietitian referral."
+        },
+        {
+          "value": "DM clinic 2/52",
+          "source": "DM clinic 2/52."
+        }
+      ]
+    }
+  },
+  "t020": {
+    "seconds": 6.51,
+    "record": {
+      "main_complaint": [
+        {
+          "value": "cough with blood streaks for 2 weeks",
+          "source": "Reason for visit: cough with blood streaks for 2 weeks."
+        }
+      ],
+      "symptoms": [
+        {
+          "value": "night sweats",
+          "source": "Other symptoms: night sweats, weight loss."
+        },
+        {
+          "value": "weight loss",
+          "source": "Other symptoms: night sweats, weight loss."
+        }
+      ],
+      "medical_history": [
+        {
+          "value": "treated for tuberculosis in 2009",
+          "source": "Past history: treated for tuberculosis in 2009."
+        }
+      ],
+      "medications": [
+        {
+          "value": "none",
+          "source": "Medications: none."
+        }
+      ],
+      "allergies": [
+        {
+          "value": "none known",
+          "source": "Allergies: none known."
+        }
+      ],
+      "exams_ordered": [
+        {
+          "value": "chest CT",
+          "source": "Orders: chest CT, sputum smear."
+        },
+        {
+          "value": "sputum smear",
+          "source": "Orders: chest CT, sputum smear."
+        }
+      ],
+      "follow_up": [
+        {
+          "value": "chest clinic within 7 days",
+          "source": "Follow-up: chest clinic within 7 days."
+        }
+      ]
+    }
+  }
+}
